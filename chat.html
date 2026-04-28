@@ -1,0 +1,108 @@
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f2f5;
+  margin: 0;
+  padding: 20px;
+}
+.container {
+  display:flex;
+  gap:20px;
+
+  max-width: 1000px;
+  margin: auto;
+}
+h1 {
+  text-align: center;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+  margin-top: 20px;
+}
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.status {
+  background: white;
+  margin-top: 20px;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.sidebar {
+  width:220px;
+  background:white;
+  padding:20px;
+  border-radius:10px;
+  box-shadow:0 2px 5px rgba(0,0,0,0.1);
+  min-height:100vh;
+}
+.sidebar a {
+  text-decoration:none;
+  color:black;
+  display:block;
+  padding:8px 0;
+}
+.main {
+  flex:1;
+}
+ul {
+  padding-left: 20px;
+}
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="sidebar">
+    <h2>BULINGA TSS</h2>
+    <p><a href="#">Dashboard</a></p>
+    <p><a href="#">My Courses</a></p>
+    <p><a href="#">Materiols</a></p>
+    <p>LEARNING</p>
+    <p><a href="#">assignment</a></p>
+    <p><a href="#">Corrections</a></p>
+    <p>PROGRESS</p>
+    <p><a href="#">My Report</a></p>
+    <footer>MUGISHA jean</footer>
+    
+  </div>
+
+  <div class="main">
+    <h1>Dashboard</h1>
+    <div class="cards">
+      <div class="card">
+        <h3>Enrolled courses</h3>
+        <p>6</p>
+      </div>
+      <div class="card">
+        <h3>pending Assignments</h3>
+        <p>3</p>
+      </div>
+      <div class="card">
+        <h3>Network topology diagram</h3>
+        <p>152005</p>
+      </div>
+      <div class="card">
+        <h3>Servers</h3>
+        <p>8</p>
+      </div>
+    </div>
+
+    <div class="status">
+      <h2>System Status</h2>
+      <ul>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+      </ul>
+    </div>
+  </div>
+</div>
+</body>
+</html>

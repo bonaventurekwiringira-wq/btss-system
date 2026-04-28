@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>School Login</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#07152b;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.container{
+    width:900px;
+    display:flex;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 0 20px rgba(0,0,0,0.4);
+}
+
+/* Left Side */
+.left{
+    width:50%;
+    padding:40px;
+    background:linear-gradient(to bottom,#00c9a7,#2d6cdf);
+    color:white;
+}
+
+.left h1{
+    font-size:42px;
+    margin:25px 0;
+}
+
+.left p{
+    line-height:1.7;
+    margin-bottom:20px;
+}
+
+.left ul{
+    padding-left:20px;
+}
+
+.left li{
+    margin:10px 0;
+}
+
+/* Right Side */
+.right{
+    width:50%;
+    background:#0d1d3a;
+    padding:40px;
+    color:white;
+}
+
+.right h2{
+    font-size:35px;
+}
+
+.right p{
+    color:#9cb3d9;
+    margin:10px 0 25px;
+}
+
+.tabs{
+    display:flex;
+    gap:10px;
+    margin-bottom:20px;
+}
+
+.tabs button{
+    flex:1;
+    padding:12px;
+    border:1px solid #00c9a7;
+    background:transparent;
+    color:white;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+.tabs button.active{
+    background:#00c9a7;
+}
+
+input{
+    width:100%;
+    padding:14px;
+    margin:10px 0;
+    background:#11284b;
+    border:none;
+    color:white;
+    border-radius:8px;
+}
+
+.login-btn{
+    width:100%;
+    padding:14px;
+    margin-top:15px;
+    background:#00c97f;
+    border:none;
+    color:white;
+    font-size:18px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+.info{
+    margin-top:20px;
+    padding:15px;
+    background:#11284b;
+    border-radius:8px;
+    font-size:14px;
+    color:#9cb3d9;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Left -->
+    <div class="left">
+        <h3>BULINGA TSS</h3>
+        <small>Technical Secondary School</small>
+
+        <h1>Your Digital Learning Space</h1>
+
+        <p>
+            Access courses, materials, assignments,
+            and your progress — all in one place.
+        </p>
+
+        <ul>
+            <li>Access course materials anytime</li>
+            <li>Submit assignments</li>
+            <li>Track your progress</li>
+            <li>Teachers upload resources</li>
+        </ul>
+    </div>
+
+    <!-- Right -->
+    <div class="right">
+        <h2>Welcome back</h2>
+        <p>Sign in to your portal</p>
+
+        <div class="tabs">
+            <button class="active">Student</button>
+            <button>Teacher</button>
+        </div>
+
+        <input type="text" placeholder="Student / Staff ID">
+        <input type="password" placeholder="Password">
+
+        <button class="login-btn" onclick="login()">Sign In →</button>
+
+        <div class="info">
+            Student: STU-2024-001 / pass: student123<br><br>
+            Teacher: TCH-001 / pass: teacher123
+        </div>
+    </div>
+
+</div>
+
+<script>
+function login(){
+    alert("Login Successful!");
+}
+</script>
+
+</body>
+</html>

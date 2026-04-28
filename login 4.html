@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<meta name='viewport' content='width=device-width,initial-scale=1.0'>
+<title>Bulinga Dashboard</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Segoe UI,Arial,sans-serif}
+body{background:#031227;color:#fff}
+.wrapper{display:flex;min-height:100vh}
+.sidebar{width:260px;background:#08182f;border-right:1px solid #173256;padding:18px;display:flex;flex-direction:column;justify-content:space-between}
+.logo{font-size:32px;font-weight:800}.sub{display:inline-block;background:#0d6f63;color:#7fffd4;padding:6px 14px;border-radius:20px;font-size:14px;margin-top:8px}
+.group{margin-top:24px;color:#7c95ba;font-size:13px;font-weight:700}
+.menu a{display:block;text-decoration:none;color:#b7c7e6;padding:14px 16px;border-radius:12px;margin-top:10px}
+.menu a.active,.menu a:hover{background:#0d5f5f;color:#fff}
+.user{padding-top:20px;border-top:1px solid #173256;font-weight:700}.user small{display:block;color:#8ca2c9}
+.main{flex:1;padding:22px}
+.topbar{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}.topbar h1{font-size:48px}
+.logout{border:1px solid #28456d;background:transparent;color:#b9c8e8;padding:12px 18px;border-radius:12px}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:22px}
+.card,.panel{background:linear-gradient(90deg,#0b1f3f,#081a33);border:1px solid #1b355d;border-radius:16px;padding:22px}
+.card h2{font-size:56px}.card p{color:#8ea5cb;margin-top:8px;font-size:22px}
+.panel{margin-bottom:18px}.panel h3{font-size:34px;margin-bottom:14px}
+.item{background:rgba(20,40,75,.65);border:1px solid #1a3358;border-radius:14px;padding:20px;margin-top:12px;display:flex;justify-content:space-between;align-items:center}
+.item b{font-size:30px}.item small{display:block;color:#88a1ca;font-size:20px;margin-top:4px}
+.btn{padding:10px 18px;border-radius:18px;border:none;color:#fff;font-weight:700}
+.yellow{background:#7a5c12}.purple{background:#4f3c8a}.green{background:#056b5d}
+.activity{padding-left:20px;border-left:3px solid #1ec98d;margin:18px 0}.activity p{font-size:28px}.activity span{color:#8ea5cb}
+@media(max-width:1200px){.cards{grid-template-columns:repeat(2,1fr)}.topbar h1{font-size:34px}.item b{font-size:22px}.item small,.card p{font-size:16px}.card h2{font-size:38px}}
+</style>
+</head>
+<body>
+<div class='wrapper'>
+<div class='sidebar'>
+<div>
+<div class='logo'>🏠 BULINGA TSS</div><div class='sub'>STUDENT PORTAL</div>
+<div class='group'>MAIN</div><div class='menu'>
+<a class='active' href='#'>🏠 Dashboard</a>
+<a href='#'>📚 My Courses</a>
+<a href='#'>📁 Materials</a>
+</div>
+<div class='group'>LEARNING</div><div class='menu'>
+<a href='#'>📝 Assignments</a>
+<a href='#'>✅ Corrections</a>
+</div>
+<div class='group'>PROGRESS</div><div class='menu'><a href='#'>📊 My Report</a></div>
+</div>
+<div class='user'>🧑 MUGISHA Jean<small>STU-2024-081</small></div>
+</div>
+<div class='main'>
+<div class='topbar'><h1>Dashboard</h1><button class='logout'>Logout</button></div>
+<div class='cards'>
+<div class='card'><h2>6</h2><p>Enrolled Courses</p></div>
+<div class='card'><h2>3</h2><p>Pending Assignments</p></div>
+<div class='card'><h2>12</h2><p>Completed Tasks</p></div>
+<div class='card'><h2>78%</h2><p>Overall Score</p></div>
+</div>
+<div class='panel'><h3>📅 Recent Assignments Due</h3>
+<div class='item'><div><b>Network Topology Diagram</b><small>Computer Networks</small><small>Due: Tomorrow, May 15 2025</small></div><button class='btn yellow'>Pending</button></div>
+<div class='item'><div><b>Algorithm Flowchart Task</b><small>Programming Fundamentals</small><small>Submitted: May 10 2025</small></div><button class='btn purple'>Graded ✓</button></div>
+</div>
+<div class='panel'><h3>📁 Latest Materials</h3>
+<div class='item'><div><b>Introduction to Networking - Chapter 3</b><small>PDF • Computer Networks • Uploaded 2 days ago</small></div><button class='btn green'>View</button></div>
+<div class='item'><div><b>How Loops Work - Video Tutorial</b><small>Video • Programming • Uploaded today</small></div><button class='btn green'>Watch</button></div>
+</div>
+<div class='panel'><h3>⚡ Activities</h3>
+<div class='activity'><p>You submitted Algorithm Flowchart Task</p><span>May 10, 2025 • 10:30 AM</span></div>
+<div class='activity'><p>You completed Programming Fundamentals quiz</p><span>May 9, 2025 • 03:15 PM</span></div>
+<div class='activity'><p>You downloaded Introduction to Networking - Chapter 2</p><span>May 8, 2025 • 11:45 AM</span></div>
+<div class='panel'><h3>📚 My Courses</h3>
+<div style='display:grid;grid-template-columns:repeat(3,1fr);gap:16px'>
+<div class='card'><p style='color:#00e0b8;font-weight:700'>NETWORKS</p><b style='font-size:28px'>Computer Networks</b><small style='display:block;color:#8ea5cb;margin:8px 0'>Mr. HABIMANA Eric</small><div class='bar'><div class='fill' style='width:65%'></div></div><small>65%</small></div>
+<div class='card'><p style='color:#00e0b8;font-weight:700'>PROGRAMMING</p><b style='font-size:28px'>Programming Fundamentals</b><small style='display:block;color:#8ea5cb;margin:8px 0'>Mrs. UWIMANA Grace</small><div class='bar'><div class='fill' style='width:80%'></div></div><small>80%</small></div>
+<div class='card'><p style='color:#00e0b8;font-weight:700'>MATH</p><b style='font-size:28px'>Mathematics S4</b><small style='display:block;color:#8ea5cb;margin:8px 0'>Mr. NZEYIMANA Paul</small><div class='bar'><div class='fill' style='width:55%'></div></div><small>55%</small></div>
+<div class='card'><p style='color:#00e0b8;font-weight:700'>ENGLISH</p><b style='font-size:28px'>English Language</b><small style='display:block;color:#8ea5cb;margin:8px 0'>Mrs. INGABIRE Alice</small><div class='bar'><div class='fill' style='width:90%'></div></div><small>90%</small></div>
+<div class='card'><p style='color:#00e0b8;font-weight:700'>ENTREPRENEURSHIP</p><b style='font-size:28px'>Entrepreneurship</b><small style='display:block;color:#8ea5cb;margin:8px 0'>Mr. BIZIMANA Denis</small><div class='bar'><div class='fill' style='width:70%'></div></div><small>70%</small></div>
+<div class='card'><p style='color:#00e0b8;font-weight:700'>ICT</p><b style='font-size:28px'>ICT Fundamentals</b><small style='display:block;color:#8ea5cb;margin:8px 0'>Mrs. UWIMANA Grace</small><div class='bar'><div class='fill' style='width:75%'></div></div><small>75%</small></div>
+</div></div>
+</div></div>
+</body></html>

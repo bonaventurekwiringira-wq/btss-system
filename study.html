@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student / Teacher Login</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial;
+}
+
+body{
+    background:#081b33;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.container{
+    width:850px;
+    display:flex;
+    border-radius:20px;
+    overflow:hidden;
+}
+
+/* Left */
+.left{
+    width:50%;
+    background:linear-gradient(#00c9a7,#2e67ff);
+    color:white;
+    padding:40px;
+}
+
+.left h1{
+    margin:40px 0;
+    font-size:38px;
+}
+
+.left li{
+    margin:12px 0;
+}
+
+/* Right */
+.right{
+    width:50%;
+    background:#0e1e3b;
+    color:white;
+    padding:40px;
+}
+
+.tabs{
+    display:flex;
+    gap:10px;
+    margin:20px 0;
+}
+
+.tabs button{
+    flex:1;
+    padding:12px;
+    border:none;
+    cursor:pointer;
+    border-radius:8px;
+    background:#13294b;
+    color:white;
+}
+
+.tabs .active{
+    background:#00c9a7;
+}
+
+input{
+    width:100%;
+    padding:14px;
+    margin:10px 0;
+    border:none;
+    border-radius:8px;
+    background:#13294b;
+    color:white;
+}
+
+.login{
+    width:100%;
+    padding:14px;
+    background:#00c97f;
+    border:none;
+    border-radius:8px;
+    color:white;
+    cursor:pointer;
+    margin-top:10px;
+}
+
+#msg{
+    margin-top:15px;
+    color:yellow;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="left">
+<h2>BULINGA TSS</h2>
+<h1>Your Digital Learning Space</h1>
+
+<ul>
+<li>Access materials anytime</li>
+<li>Submit assignments</li>
+<li>Track progress</li>
+<li>Teacher resources</li>
+</ul>
+</div>
+
+<div class="right">
+<h1>Welcome Back</h1>
+<p>Sign in to portal</p>
+
+<div class="tabs">
+<button id="studentBtn" class="active" onclick="setUser('student')">Student</button>
+<button id="teacherBtn" onclick="setUser('teacher')">Teacher</button>
+</div>
+
+<input type="text" id="userid" placeholder="Enter ID">
+<input type="password" id="password" placeholder="Enter Password">
+
+<button class="login" onclick="login()">Sign In</button>
+
+<p id="msg"></p>
+
+</div>
+
+</div>
+
+<script>/*
+let userType = "student";
+
+function setUser(type){
+    userType = type;
+
+    document.getElementById("studentBtn").classList.remove("active");
+    document.getElementById("teacherBtn").classList.remove("active");
+
+    if(type=="student"){
+        document.getElementById("studentBtn").classList.add("active");
+    }else{
+        document.getElementById("teacherBtn").classList.add("active");
+    }
+}
+
+function login(){
+
+    let id = document.getElementById("userid").value;
+    let pass = document.getElementById("password").value;
+    let msg = document.getElementById("msg");
+
+    if(userType=="student"){
+        if(id=="STUDENT" && pass=="1234"){
+            msg.innerHTML = "Student Login Successful";
+        
+        }else{
+            msg.innerHTML = "Wrong Student ID or Password";
+        }
+    }
+
+    if(userType=="teacher"){
+        if(id=="TCH001" && pass=="5678"){
+            msg.innerHTML = "Teacher Login Successful";
+        }else{
+            msg.innerHTML = "Wrong Teacher ID or Password";
+        }
+    }
+}*/
+</script>
+
+</body>
+</html>
